@@ -1,0 +1,151 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* BarrioActivo Theme Colors */
+  --background: #F8FAFC;
+  --foreground: #191c1e;
+  --card: #ffffff;
+  --card-foreground: #191c1e;
+  --popover: #ffffff;
+  --popover-foreground: #191c1e;
+  /* Primary: Verde BarrioActivo */
+  --primary: #006E2F;
+  --primary-foreground: #ffffff;
+  /* Secondary: Azul */
+  --secondary: #0058BE;
+  --secondary-foreground: #ffffff;
+  /* Muted */
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  /* Accent */
+  --accent: #e0f2e7;
+  --accent-foreground: #006E2F;
+  /* Destructive/Tertiary: Rojo/Vino */
+  --destructive: #9F3D54;
+  --destructive-foreground: #ffffff;
+  --tertiary: #9F3D54;
+  --tertiary-foreground: #ffffff;
+  /* Borders and Inputs */
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #006E2F;
+  /* Charts */
+  --chart-1: #006E2F;
+  --chart-2: #0058BE;
+  --chart-3: #9F3D54;
+  --chart-4: #10b981;
+  --chart-5: #6366f1;
+  --radius: 0.75rem;
+  /* Sidebar */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #191c1e;
+  --sidebar-primary: #006E2F;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e0f2e7;
+  --sidebar-accent-foreground: #006E2F;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #006E2F;
+  /* Surface variants */
+  --surface: #F8FAFC;
+  --surface-container: #f1f5f9;
+  --surface-container-high: #e2e8f0;
+  --on-surface-variant: #64748b;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --card: #1e293b;
+  --card-foreground: #f8fafc;
+  --popover: #1e293b;
+  --popover-foreground: #f8fafc;
+  --primary: #7fda8e;
+  --primary-foreground: #002109;
+  --secondary: #5b94fd;
+  --secondary-foreground: #001a42;
+  --muted: #334155;
+  --muted-foreground: #94a3b8;
+  --accent: #1e3a2f;
+  --accent-foreground: #7fda8e;
+  --destructive: #ffb2be;
+  --destructive-foreground: #400015;
+  --border: #334155;
+  --input: #334155;
+  --ring: #7fda8e;
+  --chart-1: #7fda8e;
+  --chart-2: #5b94fd;
+  --chart-3: #ffb2be;
+  --chart-4: #34d399;
+  --chart-5: #818cf8;
+  --sidebar: #1e293b;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #7fda8e;
+  --sidebar-primary-foreground: #002109;
+  --sidebar-accent: #1e3a2f;
+  --sidebar-accent-foreground: #7fda8e;
+  --sidebar-border: #334155;
+  --sidebar-ring: #7fda8e;
+  --surface: #0f172a;
+  --surface-container: #1e293b;
+  --surface-container-high: #334155;
+  --on-surface-variant: #94a3b8;
+}
+
+@theme inline {
+  --font-sans: 'Inter', 'system-ui', 'sans-serif';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-foreground: var(--tertiary-foreground);
+  --color-surface: var(--surface);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
