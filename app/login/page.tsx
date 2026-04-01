@@ -21,15 +21,16 @@ export default function LoginPage() {
     setIsLoading(true)
     
     // Mock login - redirige según el email
+    // IMPORTANTE: El orden de las condiciones importa - verificar roles específicos primero
     setTimeout(() => {
-      if (email.includes("admin") || email.includes("chec")) {
-        router.push("/dashboard/entity-admin")
+      if (email.includes("operator")) {
+        router.push("/dashboard/operator")
       } else if (email.includes("ops") || email.includes("barrio")) {
         router.push("/dashboard/ops")
-      } else if (email.includes("operator")) {
-        router.push("/dashboard/operator")
       } else if (email.includes("ally") || email.includes("aliado") || email.includes("alcaldia")) {
         router.push("/dashboard/ally")
+      } else if (email.includes("admin") || email.includes("chec")) {
+        router.push("/dashboard/entity-admin")
       } else {
         // Default to entity admin for demo
         router.push("/dashboard/entity-admin")
